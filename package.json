@@ -1,0 +1,27 @@
+{
+  "name": "wake-up-stakes",
+  "version": "1.0.0",
+  "description": "Financial accountability app to help users build consistent wake-up habits",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "mobile"
+  ],
+  "scripts": {
+    "backend": "npm run dev --workspace=backend",
+    "mobile": "npm run start --workspace=mobile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nitantbhartia/Alarmme"
+  },
+  "keywords": [
+    "alarm",
+    "accountability",
+    "wake-up",
+    "habits",
+    "fintech"
+  ],
+  "author": "",
+  "license": "MIT"
+}
